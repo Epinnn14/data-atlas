@@ -44,20 +44,34 @@ The course is organised in four levels. All of them are open from the start; eac
 optional exam (ten quiz questions and two exercises) that marks the level as finished, and each has
 a mini project that puts its lessons together.
 
-| Level | Parts | Status |
+| Level | Parts | Lessons |
 |---|---|---|
-| **1. Foundations** | Working with data · SQL | ready: 11 lessons and a mini project |
-| **2. Data analyst** | Data analysis with Python · Charts, dashboards and stories | next |
-| **3. Data engineer** | Data modelling · Data engineering | planned |
-| **4. Information systems** | Information systems · Governance, privacy and security | planned |
+| **1. Foundations** | Working with data · SQL | 11, and a mini project |
+| **2. Data analyst** | Data analysis with Python · Charts, dashboards and stories | 9, and a mini project |
+| **3. Data engineer** | Data modelling · Data engineering | 8, and a mini project |
+| **4. Information systems** | Information systems · Governance, privacy and security | 7, and a mini project |
 
 | Part | Lessons |
 |---|---|
 | **Working with data** | Data jobs and the life of data · Tables, types and tidy data · Meet Kopi Kita, the sample data |
 | **SQL** | SELECT, sorting and the order a query runs in · Filtering rows with WHERE · Counting and summing with GROUP BY · Joining tables · Subqueries and CTEs · Window functions · Dates, text and cleaning messy values · Creating tables and changing data |
+| **Data analysis with Python** | pandas for people who know SQL · Cleaning data with pandas · Describing data · Samples, uncertainty and confidence intervals · A/B tests and statistical significance · Metrics, cohorts and funnels |
+| **Charts, dashboards and stories** | Choosing the right chart · Drawing clear charts with matplotlib · Dashboards, BI tools and telling the story |
+| **Data modelling** | Designing tables for applications · Dimensional modelling and the star schema · Slowly changing dimensions |
+| **Data engineering** | File formats: CSV, JSON and Parquet · ETL, ELT and loads you can run twice · Orchestration: scheduling pipelines · Warehouses, lakes and streaming · Data quality, tests and analytics engineering |
+| **Information systems** | What an information system is · Enterprise systems: ERP, CRM and SCM · Business processes and process mining · Systems analysis and design |
+| **Governance, privacy and security** | Data governance, metadata and lineage · Personal data and privacy law · IT governance and information security |
 
-The first mini project, *Kopi Kita's year in review*, asks for the headline numbers of 2025, how
-many customers come back, where the app funnel loses people, and how the stores rank.
+Each level ends with a mini project on the same data:
+
+1. *Kopi Kita's year in review*: the headline numbers of 2025, how many customers come back, where
+   the app funnel loses people, and how the stores rank.
+2. *Why did December drop?* Revenue fell 40% from November to December. Find out where, and whether
+   the average order changed, then write the answer the owners need.
+3. *Kopi Kita's first warehouse*: build a small star schema from the source tables, protect it with
+   data tests, and set up the freshness alert that would have caught Medan's missing data.
+4. *A privacy-safe data export*: a partner bank wants customer data. Decide what can leave, build an
+   aggregated export that hides small groups, and give the internal analyst a pseudonymised table.
 
 ## Three sites, one path
 
@@ -65,8 +79,8 @@ Data Atlas has two sister sites on the same address, and your progress in each s
 others' home pages:
 
 - [codepedia](https://epinnn14.github.io/codepedia/) teaches programming languages from scratch,
-  including the Python that the analysis lessons here use. SQL needs no programming, so you can
-  start here first.
+  including the Python that the Level 2 lessons here use. SQL needs no programming, so Level 1
+  works without it.
 - [ml-atlas](https://epinnn14.github.io/ml-atlas/) teaches machine learning, the step after the data
   is clean and understood.
 
