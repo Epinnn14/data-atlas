@@ -6,6 +6,7 @@ type Loader = () => Promise<Record<string, ComponentType<Record<string, string>>
 const data: Loader = () => import("./data.tsx") as never;
 const analysis: Loader = () => import("./analysis.tsx") as never;
 const engineering: Loader = () => import("./engineering.tsx") as never;
+const systems: Loader = () => import("./systems.tsx") as never;
 
 const TABLE: Record<string, [Loader, string]> = {
   "data-lifecycle": [data, "DataLifecycle"],
@@ -33,6 +34,13 @@ const TABLE: Record<string, [Loader, string]> = {
   "pipeline-dag": [engineering, "PipelineDag"],
   "stream-windows": [engineering, "StreamWindows"],
   "quality-checks": [engineering, "QualityChecks"],
+  "is-pyramid": [systems, "IsPyramid"],
+  "integration": [systems, "Integration"],
+  "process-flow": [systems, "ProcessFlow"],
+  "sdlc": [systems, "Sdlc"],
+  "lineage": [systems, "Lineage"],
+  "pseudonymise": [systems, "Pseudonymise"],
+  "rbac-matrix": [systems, "RbacMatrix"],
 };
 
 const cache = new Map<string, ComponentType<Record<string, string>>>();

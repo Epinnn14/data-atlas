@@ -580,3 +580,26 @@ table.cohort td, table.cohort th { text-align: center; min-width: 3.2em; }
 .qtests li.ok { border-color: var(--good); background: var(--good-soft); }
 .qtests li.no { border-color: var(--bad); background: var(--bad-soft); }
 @media (max-width: 760px) { .qtests li { grid-template-columns: 1fr; } }
+
+/* ---------- information systems visuals */
+.pyramid { display: grid; justify-items: center; gap: 4px; margin: 6px 0; }
+.pyramid button { font: 600 .9rem var(--sans); padding: 10px 8px; border: 1px solid var(--accent); background: var(--surface); color: var(--ink); border-radius: var(--r-sm); cursor: pointer; }
+.pyramid button[aria-pressed="true"] { background: var(--accent); color: var(--on-accent); }
+.pyramid button:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+.int-link { stroke: var(--rule-strong); stroke-width: 1.4; }
+.int-node rect { fill: var(--surface); stroke: var(--accent); }
+.int-node text, .int-hub text { font: 600 11.5px var(--sans); fill: var(--ink); }
+.int-hub rect { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2; }
+.lanes .lane { fill: var(--surface); } .lanes .lane.alt { fill: var(--sunk); }
+.lanes .lane-name { font: 600 12px var(--sans); fill: var(--muted); }
+.flow-step { fill: var(--accent-soft); stroke: var(--accent); }
+.flow-text { font: 10.5px var(--sans); fill: var(--ink); }
+.flow-edge { stroke: var(--accent); stroke-width: 1.4; }
+.sdlc { list-style: none; padding: 0; margin: 6px 0; display: grid; gap: 5px; }
+.sdlc.water li { padding: 6px 10px; border: 1px solid var(--accent); border-radius: var(--r-sm); background: var(--accent-soft); width: fit-content; font: 600 .88rem var(--sans); }
+.sdlc.sprints { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.sprint { border: 1px solid var(--accent); border-radius: var(--r-sm); padding: 8px; display: grid; gap: 4px; font-size: .8rem; background: var(--surface); }
+.sprint em { font-style: normal; color: var(--accent-ink); }
+@media (max-width: 760px) { .sdlc.sprints { grid-template-columns: 1fr 1fr; } }
+.dag-node.up rect { fill: var(--accent-soft); stroke: var(--accent); }
+.rbac td { text-align: center; font-weight: 700; color: var(--good); }
