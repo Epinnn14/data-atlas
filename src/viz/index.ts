@@ -4,6 +4,7 @@ import { lazy, type ComponentType } from "react";
 
 type Loader = () => Promise<Record<string, ComponentType<Record<string, string>>>>;
 const data: Loader = () => import("./data.tsx") as never;
+const analysis: Loader = () => import("./analysis.tsx") as never;
 
 const TABLE: Record<string, [Loader, string]> = {
   "data-lifecycle": [data, "DataLifecycle"],
@@ -15,6 +16,15 @@ const TABLE: Record<string, [Loader, string]> = {
   "join-types": [data, "JoinTypes"],
   "window-frame": [data, "WindowFrame"],
   "date-trunc": [data, "DateTrunc"],
+  "sql-pandas": [analysis, "SqlPandas"],
+  "distribution": [analysis, "Distribution"],
+  "ci-sampling": [analysis, "CiSampling"],
+  "ab-test": [analysis, "AbTest"],
+  "cohort-grid": [analysis, "CohortGrid"],
+  "chart-choice": [analysis, "ChartChoice"],
+  "missing-values": [analysis, "MissingValues"],
+  "chart-makeover": [analysis, "ChartMakeover"],
+  "dashboard-sketch": [analysis, "DashboardSketch"],
 };
 
 const cache = new Map<string, ComponentType<Record<string, string>>>();

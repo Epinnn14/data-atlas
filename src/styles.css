@@ -516,3 +516,43 @@ table.mini tr.g5 td { background: color-mix(in srgb, #a3271f 12%, var(--surface)
 .erd-link line { stroke: var(--rule-strong); stroke-width: 1.3; }
 .erd-link.on line { stroke: var(--accent); stroke-width: 2.2; }
 .erd-link text { font: 11px var(--mono); fill: var(--accent-ink); paint-order: stroke; stroke: var(--surface); stroke-width: 4px; }
+
+/* ---------- data analyst visuals */
+.code-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.code-pair pre { margin: 0; padding: 10px 12px; background: var(--code-bg); border-radius: var(--r-sm); font-size: .84rem; overflow-x: auto; }
+@media (max-width: 760px) { .code-pair { grid-template-columns: 1fr; } }
+.mark-line { stroke-width: 2.2; }
+.mark-line.mean { stroke: var(--cat1); }
+.mark-line.median { stroke: var(--accent); stroke-dasharray: 5 4; }
+.mark-line.truth { stroke: var(--ink); stroke-dasharray: 4 4; stroke-width: 1.4; }
+.mark-text { font: 600 12px var(--sans); }
+.mark-text.mean { fill: var(--cat1); } .mark-text.median { fill: var(--accent-ink); }
+.ci line { stroke-width: 2; } .ci.hit line { stroke: var(--accent); } .ci.hit circle { fill: var(--accent); }
+.ci.miss line { stroke: var(--bad); stroke-width: 2.6; } .ci.miss circle { fill: var(--bad); }
+.ab-bars { display: grid; gap: 8px; margin: 4px 0 8px; }
+.ab-row { display: grid; grid-template-columns: 6.5em 1fr 4em; gap: 10px; align-items: center; font-size: .92rem; }
+.ab-track { height: 14px; background: var(--sunk); border-radius: 7px; overflow: hidden; }
+.ab-track span { display: block; height: 100%; background: var(--accent); }
+.series.c0 { fill: var(--cat0); stroke: var(--cat0); } .series.c1 { fill: var(--cat1); stroke: var(--cat1); } .series.c2 { fill: var(--cat2); stroke: var(--cat2); }
+.series polyline { fill: none; stroke-width: 2.5; }
+.series text { stroke: none; font: 600 11.5px var(--sans); }
+.series .on-fill, .on-fill { fill: #fff; stroke: none; font: 600 12px var(--sans); }
+.legend { display: flex; gap: 14px; flex-wrap: wrap; font-size: .86rem; margin: 6px 0 0; }
+.legend .key::before { content: ""; display: inline-block; width: .8em; height: .8em; border-radius: 2px; margin-right: 5px; vertical-align: -1px; }
+.legend .key.c0::before { background: var(--cat0); } .legend .key.c1::before { background: var(--cat1); } .legend .key.c2::before { background: var(--cat2); }
+table.cohort td, table.cohort th { text-align: center; min-width: 3.2em; }
+.makeover .chart-title { font: 600 14px var(--sans); fill: var(--ink); }
+.makeover .tick-label { font: 11px var(--sans); fill: var(--muted); }
+.makeover .busy-bg { fill: color-mix(in srgb, var(--cat2) 10%, var(--surface)); }
+.makeover .busy-grid { stroke: var(--rule-strong); stroke-width: 1.5; }
+.dash { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.dash .kpi { border: 1px solid var(--rule); border-radius: var(--r-sm); padding: 8px 10px; display: grid; gap: 2px; background: var(--surface); }
+.dash .kpi span { font-size: .78rem; color: var(--muted); }
+.dash .kpi strong { font: 600 1.3rem/1.1 var(--sans); }
+.dash .kpi em { font-style: normal; font-size: .8rem; }
+.dash .kpi em.down { color: var(--bad); }
+.dash .panel { border: 1px dashed var(--rule-strong); border-radius: var(--r-sm); padding: 18px 10px; font-size: .8rem; color: var(--muted); text-align: center; grid-column: span 1; }
+.dash .panel.wide { grid-column: span 2; }
+.dash:not(.busy) .panel { min-height: 70px; }
+.dash.busy .panel { padding: 10px 6px; background: color-mix(in srgb, var(--cat1) 8%, var(--surface)); }
+@media (max-width: 760px) { .dash { grid-template-columns: 1fr 1fr; } }
