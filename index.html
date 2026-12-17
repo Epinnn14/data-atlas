@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Learn to work with data: SQL, analysis, data engineering and information systems, with lessons, quizzes and SQL and Python exercises that run in your browser." />
+    <meta name="theme-color" content="#f6f4ee" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <title>Data Atlas</title>
+    <script>
+      try { const t = localStorage.getItem("data-atlas:theme"); if (t) document.documentElement.dataset.theme = t; } catch {}
+      // a copy of the site, DuckDB and Python for offline use (not in development, where files change)
+      if ("%PROD%" === "true" && "serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+[
+  { "id": "foundations", "title": "Working with data", "blurb": "What data jobs do all day, what data looks like when it is ready to use, and the sample data of this course.",
+    "tr": { "title": "Bekerja dengan data", "blurb": "Apa yang dikerjakan pekerjaan data setiap hari, seperti apa data yang siap dipakai, dan data contoh kursus ini." } },
+  { "id": "sql", "title": "SQL", "blurb": "Asking questions of tables: filtering, grouping, joins, subqueries, window functions, dates and text, and changing data. Every query runs on real data in DuckDB.",
+    "tr": { "title": "SQL", "blurb": "Bertanya kepada tabel: menyaring, mengelompokkan, join, subquery, window function, tanggal dan teks, serta mengubah data. Setiap query berjalan pada data sungguhan di DuckDB." } },
+  { "id": "analysis", "title": "Data analysis", "blurb": "pandas for cleaning and exploring, descriptive statistics, sampling and confidence, A/B tests, and the metrics businesses run on.",
+    "tr": { "title": "Analisis data", "blurb": "pandas untuk membersihkan dan menjelajahi data, statistik deskriptif, sampling dan kepercayaan, uji A/B, serta metrik yang menggerakkan bisnis." } },
+  { "id": "visualization", "title": "Charts, dashboards and stories", "blurb": "Choosing the right chart, drawing it well, designing dashboards people use, and presenting what the data says.",
+    "tr": { "title": "Grafik, dashboard, dan cerita", "blurb": "Memilih grafik yang tepat, menggambarnya dengan baik, merancang dashboard yang benar-benar dipakai, dan menyampaikan apa kata data." } },
+  { "id": "modelling", "title": "Data modelling", "blurb": "Designing tables: normal forms for applications, star schemas for analysis, slowly changing dimensions, and the trade-offs between them.",
+    "tr": { "title": "Pemodelan data", "blurb": "Merancang tabel: bentuk normal untuk aplikasi, star schema untuk analisis, slowly changing dimension, dan kompromi di antaranya." } },
+  { "id": "engineering", "title": "Data engineering", "blurb": "File formats, ETL and ELT pipelines, orchestration, warehouses and lakehouses, batch and streaming, data quality and analytics engineering.",
+    "tr": { "title": "Data engineering", "blurb": "Format file, pipeline ETL dan ELT, orkestrasi, warehouse dan lakehouse, batch dan streaming, kualitas data, serta analytics engineering." } },
+  { "id": "information-systems", "title": "Information systems", "blurb": "How organisations run on information: types of systems, ERP and CRM, business processes, and analysing and designing a system.",
+    "tr": { "title": "Sistem informasi", "blurb": "Bagaimana organisasi berjalan dengan informasi: jenis sistem, ERP dan CRM, proses bisnis, serta menganalisis dan merancang sistem." } },
+  { "id": "governance", "title": "Governance, privacy and security", "blurb": "Owning and documenting data, privacy law, access control, IT governance frameworks and keeping systems secure.",
+    "tr": { "title": "Tata kelola, privasi, dan keamanan", "blurb": "Kepemilikan dan dokumentasi data, hukum privasi, kontrol akses, kerangka tata kelola TI, dan menjaga sistem tetap aman." } }
+]

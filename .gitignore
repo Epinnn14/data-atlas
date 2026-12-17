@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+public/pyodide/
+*.log
+data-atlas-site.zip
+data-atlas-site/
+*.tsbuildinfo

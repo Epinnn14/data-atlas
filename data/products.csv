@@ -1,0 +1,15 @@
+product_id,name,category,price
+1,Espresso,coffee,22000
+2,Americano,coffee,25000
+3,Cafe Latte,coffee,32000
+4,Cappuccino,coffee,32000
+5,Es Kopi Susu Gula Aren,coffee,28000
+6,Cold Brew,coffee,35000
+7,Matcha Latte,non-coffee,34000
+8,Chocolate,non-coffee,30000
+9,Teh Tarik,non-coffee,24000
+10,Croissant,food,26000
+11,Banana Bread,food,24000
+12,Roti Bakar,food,22000
+13,Nasi Goreng,food,38000
+14,Coffee Beans 250g,retail,95000

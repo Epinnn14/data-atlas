@@ -1,0 +1,27 @@
+// Every lesson visual, by the name used in <!-- viz: name --> markers. Each part of the course is
+// its own chunk, loaded the first time one of its visuals is shown.
+import { lazy, type ComponentType } from "react";
+
+type Loader = () => Promise<Record<string, ComponentType<Record<string, string>>>>;
+const data: Loader = () => import("./data.tsx") as never;
+
+const TABLE: Record<string, [Loader, string]> = {
+  "data-lifecycle": [data, "DataLifecycle"],
+  "tidy-data": [data, "TidyData"],
+  "kopi-erd": [data, "KopiErd"],
+  "query-order": [data, "QueryOrder"],
+  "null-logic": [data, "NullLogic"],
+  "group-by": [data, "GroupBy"],
+  "join-types": [data, "JoinTypes"],
+  "window-frame": [data, "WindowFrame"],
+  "date-trunc": [data, "DateTrunc"],
+};
+
+const cache = new Map<string, ComponentType<Record<string, string>>>();
+/** The component for a visual, or null for an unknown name. */
+export function vizComponent(name: string): ComponentType<Record<string, string>> | null {
+  const entry = TABLE[name];
+  if (!entry) return null;
+  if (!cache.has(name)) cache.set(name, lazy(() => entry[0]().then((m) => ({ default: m[entry[1]] }))));
+  return cache.get(name)!;
+}
