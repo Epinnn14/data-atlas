@@ -556,3 +556,27 @@ table.cohort td, table.cohort th { text-align: center; min-width: 3.2em; }
 .dash:not(.busy) .panel { min-height: 70px; }
 .dash.busy .panel { padding: 10px 6px; background: color-mix(in srgb, var(--cat1) 8%, var(--surface)); }
 @media (max-width: 760px) { .dash { grid-template-columns: 1fr 1fr; } }
+
+/* ---------- data engineer visuals */
+.storage { display: flex; flex-wrap: wrap; gap: 3px; font: .78rem var(--mono); margin: 8px 0; }
+.storage .cell { padding: 4px 6px; border: 1px solid var(--rule); border-radius: 3px; background: var(--surface); }
+.storage .cell.read { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+.dag-node rect { fill: var(--surface); stroke: var(--good); stroke-width: 1.6; }
+.dag-node text { font: 11.5px var(--mono); fill: var(--ink); }
+.dag-node { cursor: pointer; }
+.dag-node:focus-visible rect { stroke: var(--focus); stroke-width: 3; }
+.dag-node.failed rect { fill: var(--bad-soft); stroke: var(--bad); stroke-width: 2.4; }
+.dag-node.blocked rect { fill: var(--sunk); stroke: var(--rule-strong); stroke-dasharray: 4 3; }
+.dag-node.blocked text { fill: var(--muted); }
+.dag-edge { stroke: var(--rule-strong); stroke-width: 1.5; }
+.dag-edge.off { stroke-dasharray: 4 4; }
+.dag-head { fill: var(--rule-strong); }
+.axis-line { stroke: var(--rule-strong); stroke-width: 1.5; }
+.ev-dot { fill: var(--accent); }
+.win rect { fill: var(--accent-soft); stroke: var(--accent); }
+.win text { font: 600 11px var(--sans); fill: var(--accent-ink); }
+.qtests { list-style: none; padding: 0; margin: 6px 0 0; display: grid; gap: 5px; }
+.qtests li { display: grid; grid-template-columns: minmax(12em, auto) 1fr; gap: 10px; padding: 6px 8px; border: 1px solid var(--rule); border-radius: var(--r-sm); font-size: .88rem; }
+.qtests li.ok { border-color: var(--good); background: var(--good-soft); }
+.qtests li.no { border-color: var(--bad); background: var(--bad-soft); }
+@media (max-width: 760px) { .qtests li { grid-template-columns: 1fr; } }
