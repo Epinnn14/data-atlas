@@ -5,7 +5,8 @@
 //   fail at least one; every ~~~python run example must run without an error.
 //   npm run check               all lessons
 //   npm run check -- joins      only lessons whose id contains one of the words
-import { readFileSync, readdirSync, existsSync } from "node:fs";
+import { readFileSync, readdirSync, existsSync, mkdtempSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { loadLessons, loadProjects, loadTranslations } from "./load-lessons.mjs";
 import { sqlEngine } from "./sql-node.mjs";
@@ -19,6 +20,11 @@ const docs = [...english, ...projects, ...loadTranslations(root, english), ...lo
 const blocks = docs.flatMap((l) => l.blocks.map((b) => ({ l, b })));
 const isPy = ({ b }) => (b.type === "exercise" || b.type === "example") && b.lang === "python";
 const isSql = ({ b }) => (b.type === "exercise" || b.type === "example") && b.lang === "sql";
+
+// files a lesson writes (COPY ... TO 'stores_export.csv') land in a scratch folder, not in the repo
+const scratch = mkdtempSync(join(tmpdir(), "data-atlas-check-"));
+process.chdir(scratch);
+process.on("exit", () => rmSync(scratch, { recursive: true, force: true }));
 
 let fails = 0, count = 0;
 const t0 = Date.now();

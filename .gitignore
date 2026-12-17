@@ -6,3 +6,5 @@ public/pyodide/
 data-atlas-site.zip
 data-atlas-site/
 *.tsbuildinfo
+# files written by lessons when run outside the browser
+/*.csv
